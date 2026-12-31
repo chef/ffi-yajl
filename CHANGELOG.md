@@ -1,9 +1,16 @@
 # ffi-yajl Log
 
-<!-- latest_release -->
+<!-- latest_release 3.1.0 -->
+## [3.1.0](https://github.com/chef/ffi-yajl/tree/3.1.0) (2026-12-31)
+
+#### Merged Pull Requests
+- Fix the C extension build on Ruby 4.1: use TypedData in the encoder [#147](https://github.com/chef/ffi-yajl/pull/147) ([CyberNativeAI](https://github.com/CyberNativeAI))
 <!-- latest_release -->
 <!-- release_rollup since=3.0.1 -->
 ### Changes not yet released to rubygems.org
+
+#### Merged Pull Requests
+- Fix the C extension build on Ruby 4.1: use TypedData in the encoder [#147](https://github.com/chef/ffi-yajl/pull/147) ([CyberNativeAI](https://github.com/CyberNativeAI)) <!-- 3.1.0 -->
 <!-- release_rollup -->
 
 <!-- latest_stable_release -->
