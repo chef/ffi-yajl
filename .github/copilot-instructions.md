@@ -37,7 +37,6 @@ Provide a definitive, actionable reference so that an AI assistant (or human fol
 /.github/PULL_REQUEST_TEMPLATE.md # Default PR template
 /.github/CODEOWNERS          # Ownership & review rules (protected)
 /.github/lock.yml            # (Org/repo config locking policy)
-/.reek.yml                   # Reek configuration (if used for smell linting)
 /.rubocop.yml                # Cookstyle / RuboCop config
 /.travis.yml                 # Legacy CI (not primary now)
 ```
