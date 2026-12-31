@@ -39,7 +39,6 @@ Provide a definitive, actionable reference so that an AI assistant (or human fol
 /.github/lock.yml            # (Org/repo config locking policy)
 /.reek.yml                   # Reek configuration (if used for smell linting)
 /.rubocop.yml                # Cookstyle / RuboCop config
-/.travis.yml                 # Legacy CI (not primary now)
 ```
 (Excluded: build artifacts, vendored bundle path `vendor/bundle`, temporary directories.)
 
