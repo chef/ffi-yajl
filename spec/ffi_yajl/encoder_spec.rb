@@ -219,4 +219,12 @@ describe "FFI_Yajl::Encoder" do
       end
     end
   end
+
+  context "when the indent option is not a string" do
+    let(:options) { { pretty: true, indent: 2 } }
+
+    it "raises a TypeError" do
+      expect { encoder.encode([1]) }.to raise_error(TypeError, /indent/)
+    end
+  end
 end

@@ -222,6 +222,14 @@ describe "FFI_Yajl::Parser" do
       end
     end
 
+    context "when an IO does not return a string from read" do
+      let(:json) { double("io", read: nil) }
+
+      it "raises a ParseError" do
+        expect { parser }.to raise_error(FFI_Yajl::ParseError, /IO input/)
+      end
+    end
+
     context "when JSON is a StringIO" do
       let(:json) { StringIO.new('{"key": 1234}') }
 
