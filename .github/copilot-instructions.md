@@ -43,7 +43,7 @@ Provide a definitive, actionable reference so that an AI assistant (or human fol
 
 ---
 ## 3. Tooling & Ecosystem
-- Language: Ruby (C extensions + FFI). Ruby versions tested: 3.1, 3.4 (matrix includes Windows).
+- Language: Ruby (C extensions + FFI). Ruby versions tested: 3.1, 3.4, 4.0, 4.1 (matrix includes Windows).
 - Test Framework: RSpec (tasks: `rake spec`, environment variable `FORCE_FFI_YAJL` toggles extension vs FFI mode). Composite spec task runs both variants.
 - Style / Lint: Cookstyle (RuboCop) via `rake style` and GitHub Action `lint.yml`.
 - Build / Compile: `rake compile` builds C extensions via `rake-compiler` / `Rake::ExtensionTask`.
@@ -51,7 +51,7 @@ Provide a definitive, actionable reference so that an AI assistant (or human fol
 - Release Automation: Expeditor (.expeditor) handles version bump, changelog, gem build, publish on merge to release branch.
 - CI Pipelines:
   - `lint.yml`: Runs Cookstyle.
-  - `unit-test.yml`: Runs specs across OS (Linux and Windows) and Ruby versions (3.1, 3.4) with FORCE_FFI_YAJL=ext. Compiles extensions and executes `rake spec`.
+  - `unit-test.yml`: Runs specs across OS (Linux and Windows) and Ruby versions (3.1, 3.4, 4.0, 4.1) with FORCE_FFI_YAJL=ext. Compiles extensions and executes `rake spec`.
   - `ci-main-pull-request-checks.yml`: Stub invoking centralized org workflow for broader compliance scans (secret scanning, SBOM, optional SAST/SCA, complexity checks). Many features currently disabled via inputs.
 - Coverage Tooling: Not explicitly configured; if adding coverage enforcement, integrate `simplecov` (see Testing & Coverage section) while keeping threshold > 80%.
 
@@ -277,7 +277,7 @@ Generic mapping guidance for additional common intents:
 ## 11. CI / Expeditor Integration
 ### 11.1 GitHub Actions Workflows
 - `lint.yml`: Triggers on PR + push to main. Runs cookstyle (RuboCop variant) with problem matchers.
-- `unit-test.yml`: Triggers on PR + push. Runs RSpec across Linux (ubuntu-latest) and Windows (windows-latest) with Ruby 3.1 and 3.4. Sets FORCE_FFI_YAJL=ext environment variable. Compiles extensions and executes `rake spec`.
+- `unit-test.yml`: Triggers on PR + push. Runs RSpec across Linux (ubuntu-latest) and Windows (windows-latest) with Ruby 3.1, 3.4, 4.0, and 4.1. Sets FORCE_FFI_YAJL=ext environment variable. Compiles extensions and executes `rake spec`.
 - `ci-main-pull-request-checks.yml`: Stub invoking centralized org workflow (common security, complexity, SBOM, optional SAST/SCA). Many toggles currently off (e.g., build: false, unit-tests: false in stub layer). Provides secret scanning (Trufflehog) and SBOM generation.
 
 ### 11.2 Expeditor
