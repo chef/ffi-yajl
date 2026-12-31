@@ -1,15 +1,16 @@
 # ffi-yajl Log
 
-<!-- latest_release 3.1.3 -->
-## [3.1.3](https://github.com/chef/ffi-yajl/tree/3.1.3) (2026-12-31)
+<!-- latest_release 3.1.4 -->
+## [3.1.4](https://github.com/chef/ffi-yajl/tree/3.1.4) (2026-12-31)
 
 #### Merged Pull Requests
-- Remove unused Reek config [#150](https://github.com/chef/ffi-yajl/pull/150) ([tas50](https://github.com/tas50))
+- Reset parser state between parses in the FFI parser [#153](https://github.com/chef/ffi-yajl/pull/153) ([tas50](https://github.com/tas50))
 <!-- latest_release -->
 <!-- release_rollup since=3.0.1 -->
 ### Changes not yet released to rubygems.org
 
 #### Merged Pull Requests
+- Reset parser state between parses in the FFI parser [#153](https://github.com/chef/ffi-yajl/pull/153) ([tas50](https://github.com/tas50)) <!-- 3.1.4 -->
 - Remove unused Reek config [#150](https://github.com/chef/ffi-yajl/pull/150) ([tas50](https://github.com/tas50)) <!-- 3.1.3 -->
 - Remove leftover Travis CI config [#149](https://github.com/chef/ffi-yajl/pull/149) ([tas50](https://github.com/tas50)) <!-- 3.1.2 -->
 - Fix Cookstyle failure in the YAML benchmark [#151](https://github.com/chef/ffi-yajl/pull/151) ([tas50](https://github.com/tas50)) <!-- 3.1.1 -->
