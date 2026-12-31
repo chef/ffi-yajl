@@ -1,15 +1,16 @@
 # ffi-yajl Log
 
-<!-- latest_release 3.1.6 -->
-## [3.1.6](https://github.com/chef/ffi-yajl/tree/3.1.6) (2026-12-31)
+<!-- latest_release unreleased -->
+## Unreleased
 
 #### Merged Pull Requests
-- Raise errors for invalid argument types [#154](https://github.com/chef/ffi-yajl/pull/154) ([tas50](https://github.com/tas50))
+- Test on Ruby 4.0 and 4.1 [#148](https://github.com/chef/ffi-yajl/pull/148) ([tas50](https://github.com/tas50))
 <!-- latest_release -->
 <!-- release_rollup since=3.0.1 -->
 ### Changes not yet released to rubygems.org
 
 #### Merged Pull Requests
+- Test on Ruby 4.0 and 4.1 [#148](https://github.com/chef/ffi-yajl/pull/148) ([tas50](https://github.com/tas50)) <!-- 3.1.6 -->
 - Raise errors for invalid argument types [#154](https://github.com/chef/ffi-yajl/pull/154) ([tas50](https://github.com/tas50)) <!-- 3.1.6 -->
 - Update the README for current Ruby versions, platforms and options [#152](https://github.com/chef/ffi-yajl/pull/152) ([tas50](https://github.com/tas50)) <!-- 3.1.5 -->
 - Reset parser state between parses in the FFI parser [#153](https://github.com/chef/ffi-yajl/pull/153) ([tas50](https://github.com/tas50)) <!-- 3.1.4 -->
