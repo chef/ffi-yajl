@@ -83,6 +83,7 @@ module FFI_Yajl
       return nil if str == ""
 
       str = str.read if str.respond_to?(:read)
+      raise FFI_Yajl::ParseError, "IO input must return a string from #read" unless str.is_a?(String)
 
       # call either the ext or ffi hook
       do_yajl_parse(str, yajl_opts)

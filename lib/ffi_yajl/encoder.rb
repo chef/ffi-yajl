@@ -37,6 +37,7 @@ module FFI_Yajl
       if opts[:pretty]
         yajl_gen_opts[:yajl_gen_beautify] = true
         yajl_gen_opts[:yajl_gen_indent_string] = opts[:indent] || "  "
+        raise TypeError, "indent must be a string" unless yajl_gen_opts[:yajl_gen_indent_string].is_a?(String)
       end
 
       # call either the ext or ffi hook
