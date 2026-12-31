@@ -45,10 +45,10 @@ yaml = File.new(filename, "r")
 puts "Starting benchmark parsing #{File.size(filename)} bytes of YAML data #{times} times\n\n"
 Benchmark.bmbm do |x|
   x.report do
-    puts "YAML.load_stream"
+    puts "YAML.safe_load"
     times.times do
       yaml.rewind
-      YAML.load(yaml)
+      YAML.safe_load(yaml)
     end
   end
 end
