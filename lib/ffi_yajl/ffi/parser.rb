@@ -111,6 +111,11 @@ module FFI_Yajl
       end
 
       def do_yajl_parse(str, yajl_opts = {})
+        # discard anything left over from a previous parse on this instance
+        @key = nil
+        @stack = []
+        @key_stack = []
+
         setup_callbacks
         callback_ptr = ::FFI::MemoryPointer.new(::FFI_Yajl::YajlCallbacks)
         callbacks = ::FFI_Yajl::YajlCallbacks.new(callback_ptr)

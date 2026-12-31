@@ -572,4 +572,13 @@ describe "FFI_Yajl::Parser" do
       it_behaves_like "correct json parsing"
     end
   end
+
+  context "when a parser is reused after a parse error" do
+    let(:parser) { FFI_Yajl::Parser.new }
+
+    it "does not return data from the failed parse" do
+      expect { parser.parse('[1, {"b": [2,') }.to raise_error(FFI_Yajl::ParseError)
+      expect(parser.parse('{"a": 1}')).to eql({ "a" => 1 })
+    end
+  end
 end
